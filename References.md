@@ -8,3 +8,6 @@ http://physicstasks.eu/382/a-car-and-a-constant-braking-force
 
 Braking vehicle
 http://physicstasks.eu/1984/braking-vehicle
+
+Vehicle Dynamics,Braking & Acceleration
+http://cru.miros.gov.my/4thCIIA/vehicle%20dynamics_day1.pdf
